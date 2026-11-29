@@ -138,7 +138,7 @@ docker compose up -d
 - NPCI sandbox emulation
 - Enhanced dashboard features
 
-##Author
+### Author
 Pankaj Bijwe
 UPI Integration Framework was designed and developed as a cloud-native fintech architecture accelerator to demonstrate how modern digital payment platforms can be built using microservices, API-first design principles, containerized deployment, and scalable integration patterns.
 
