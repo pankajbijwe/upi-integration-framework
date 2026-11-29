@@ -1,41 +1,139 @@
-UPI Integration Framework
+# UPI Integration Framework
 
-**Overview UPI Integration Framework is a cloud-native fintech platform accelerator designed to demonstrate how modern payment ecosystems can be built using microservices, API-first architecture, containerized deployment, and scalable integration patterns.
+A **cloud-native fintech platform accelerator** demonstrating how modern UPI payment ecosystems can be designed using microservices, API-first architecture, and containerized deployment.
 
-The platform simulates core capabilities commonly found in UPI-enabled payment providers, payment gateways, PSPs, fintechs, merchant aggregators, and digital banking ecosystems.
+The platform simulates capabilities commonly found in UPI-enabled payment providers, payment gateways, PSPs, fintech companies, merchant aggregators, and digital banking ecosystems.
 
-This project provides a reference implementation for: UPI Payment Processing Merchant Onboarding Dynamic QR Payments Payment Orchestration Fraud Risk Assessment Settlement Processing Payment Simulation OpenAPI Documentation Containerized Deployment React-Based Dashboards Business Objectives
+> **Disclaimer:** This project is a fintech architecture accelerator and learning framework. It is not intended for production payment processing without additional security, compliance, testing, and regulatory controls.
 
-Modern payment platforms require: Rapid partner onboarding Secure payment processing Real-time operational visibility Fraud monitoring Settlement tracking API-driven integrations Cloud-native scalability This framework demonstrates how these capabilities can be implemented using industry-standard technologies and architectural patterns.
+## Key Capabilities
 
-Key Business Outcomes Merchant Enablement Supports merchant onboarding through dedicated APIs and dashboard experiences.
+- UPI payment processing
+- Merchant onboarding and profile management
+- Dynamic QR payment flows
+- Payment orchestration and lifecycle simulation
+- Fraud risk analysis and transaction scoring
+- Settlement tracking and reporting
+- Sandbox-style payment success, failure, and pending simulation
+- OpenAPI-enabled service documentation
 
-Faster Integration Provides OpenAPI-enabled services that can be integrated by partners and channels.
+## Technology Stack
 
-Operational Visibility Real-time dashboards allow operations teams and merchants to monitor platform activity.
+| Area | Technologies |
+|---|---|
+| Backend | Java 21, Spring Boot 3, Spring Data JPA |
+| APIs | OpenAPI, Swagger |
+| Database | PostgreSQL |
+| Frontend | React, Vite, Axios, Recharts |
+| Containerization | Docker, Docker Compose |
 
-Fraud Insights Dedicated fraud-analysis microservice demonstrates transaction risk scoring.
+## Solution Components
 
-Settlement Transparency Settlement services provide visibility into collected, settled, and pending funds.
+| Component | Responsibilities |
+|---|---|
+| **Auth Service** | Authentication APIs, token generation, and user validation |
+| **Merchant Service** | Merchant onboarding, registration, and profile management |
+| **Payment Service** | Transaction initiation, transaction storage, and payment lifecycle simulation |
+| **QR Service** | Dynamic UPI QR generation and merchant payment links |
+| **Fraud Service** | Risk analysis, fraud scoring, and transaction evaluation |
+| **Settlement Service** | Settlement tracking, reporting, and pending obligations |
+| **Simulator Service** | Payment success, failure, and pending-state simulation |
 
-Sandbox Environment Simulator capabilities enable testing without requiring live banking integrations.
+## Business Outcomes
 
-Solution Components Auth Service Provides: Authentication APIs Token generation User validation
+### Merchant Enablement
 
-Merchant Service Provides: Merchant onboarding Merchant registration Merchant profile management
+Supports merchant onboarding through dedicated APIs and dashboard experiences.
 
-Payment Service Provides: Transaction initiation Transaction storage Payment lifecycle simulation QR Service Provides: Dynamic UPI QR generation Merchant payment links
+### Faster Integration
 
-Fraud Service Provides: Risk analysis Fraud scoring Transaction evaluation
+Provides OpenAPI-enabled services that partners and channels can integrate quickly.
 
-Settlement Service Provides: Settlement tracking Settlement reporting Pending obligations tracking Simulator Service Provides: Payment success simulation Payment failure simulation Pending state simulation Timeout simulation Dashboards Admin Dashboard Provides operational visibility for platform administrators.
+### Operational Visibility
 
-Technology Stack: Backend Java 21 Spring Boot 3 Spring Data JPA OpenAPI / Swagger Database PostgreSQL Frontend React Vite Axios Recharts Containerization Docker Docker Compose
+Real-time dashboards allow operations teams and merchants to monitor platform activity.
 
-Design Principles: API First Design Microservices Architecture Domain Separation Containerized Deployment Modular Service Boundaries Cloud Portability Cross Platform Compatibility Current Implementation Status Implemented: Auth Service Merchant Service Payment Service QR Service Fraud Service Settlement Service Simulator Service PostgreSQL Integration Swagger Documentation Dockerized Deployment Admin Dashboard Merchant Dashboard
+### Fraud Insights
 
-Future Roadmap Phase 2 Spring Cloud Gateway JWT Authentication Role Based Access Control Redis Cache Kafka Event Streaming Phase 3 WebSocket Live Transaction Feed QR Image Generation NPCI Sandbox Emulation Fraud Rules Engine Notification Service Phase 4 Kubernetes Deployment Grafana Monitoring Prometheus Metrics Distributed Tracing CI/CD Pipelines
+A dedicated fraud-analysis microservice demonstrates transaction risk scoring.
 
-Deployment Build services: mvn clean package Build containers: docker compose build Start platform: docker compose up -d Component URL Auth Swagger http://localhost:8081/swagger-ui/index.html Merchant Swagger http://localhost:8082/swagger-ui/index.html Payment Swagger http://localhost:8083/swagger-ui/index.html QR Swagger http://localhost:8084/swagger-ui/index.html Fraud Swagger http://localhost:8085/swagger-ui/index.html Settlement Swagger http://localhost:8086/swagger-ui/index.html Simulator Swagger http://localhost:8087/swagger-ui/index.html Admin Dashboard http://localhost:3000 Merchant Dashboard http://localhost:3001
+### Settlement Transparency
 
-Disclaimer This project is intended as a fintech architecture accelerator, demonstration platform, and learning framework. It is not intended for production payment processing without additional security, compliance, encryption, monitoring, audit, fraud, and regulatory controls.**
+Settlement services provide visibility into collected, settled, and pending funds.
+
+### Sandbox Environment
+
+Simulator capabilities enable testing without requiring live banking integrations.
+
+## Modern Payment Platform Requirements
+
+- Rapid partner onboarding
+- Secure payment processing
+- Real-time operational visibility
+- Fraud monitoring
+- Settlement tracking
+- API-driven integrations
+- Cloud-native scalability
+
+## Design Principles
+
+- API-first design
+- Microservices architecture
+- Domain separation
+- Containerized deployment
+- Modular service boundaries
+- Cloud portability
+- Cross-platform compatibility
+
+## Getting Started
+
+### Prerequisites
+
+- Java 21
+- Maven
+- Docker and Docker Compose
+- PostgreSQL, when running services outside Docker Compose
+
+### Build the Services
+
+```bash
+mvn clean package
+```
+
+### Build the Containers
+
+```bash
+docker compose build
+```
+
+### Start the Platform
+
+```bash
+docker compose up -d
+```
+
+## Service URLs
+
+| Component | URL |
+|---|---|
+| Auth Swagger | http://localhost:8081/swagger-ui/index.html |
+| Merchant Swagger | http://localhost:8082/swagger-ui/index.html |
+| Payment Swagger | http://localhost:8083/swagger-ui/index.html |
+| QR Swagger | http://localhost:8084/swagger-ui/index.html |
+
+## Roadmap
+
+### Phase 2
+
+- Spring Cloud Gateway
+- JWT authentication
+- Role-based access control
+- Redis cache
+- Kafka event streaming
+
+### Phase 3
+
+- WebSocket live transaction feed
+- QR image generation
+- NPCI sandbox emulation
+- Enhanced dashboard features
