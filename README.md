@@ -137,3 +137,14 @@ docker compose up -d
 - QR image generation
 - NPCI sandbox emulation
 - Enhanced dashboard features
+
+##Author
+Pankaj Bijwe
+UPI Integration Framework was designed and developed as a cloud-native fintech architecture accelerator to demonstrate how modern digital payment platforms can be built using microservices, API-first design principles, containerized deployment, and scalable integration patterns.
+
+Connect
+https://github.com/pankajbijwe
+https://www.linkedin.com/in/pankajbijwe/
+
+Disclaimer
+This project is intended for demonstration, learning, architecture exploration, and portfolio purposes. It simulates payment platform capabilities and should not be considered production-ready without additional security, compliance, encryption, monitoring, governance, and regulatory controls.
