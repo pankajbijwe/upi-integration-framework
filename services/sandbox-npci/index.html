@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NPCI Simulator</title>
+<style>
+body{
+font-family:Arial;
+padding:40px;
+background:#0b1020;
+color:white;
+}
+button{
+padding:10px;
+margin:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>NPCI UPI Simulator</h1>
+
+<button onclick="approve()">Approve</button>
+<button onclick="fail()">Fail</button>
+
+<p id="result"></p>
+
+<script>
+
+function approve(){
+document.getElementById('result').innerText =
+'Transaction Approved';
+}
+
+function fail(){
+document.getElementById('result').innerText =
+'Transaction Failed';
+}
+
+</script>
+
+</body>
+</html>

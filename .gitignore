@@ -1,0 +1,47 @@
+# Java
+target/
+*.class
+*.log
+
+# Maven
+.mvn/
+.settings/
+.project
+.classpath
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+dist/
+
+# React Build
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Docker
+postgres-data/
+
+# Logs
+logs/
+*.log
+
+# Generated Artifacts
+*.jar
+*.war
+*.ear
+
+# Local Results
+results/
