@@ -1,0 +1,8 @@
+*.md linguist-documentation
+*.yml linguist-detectable=true
+
+docs/* linguist-documentation
+
+scripts/* linguist-vendored
+
+*.ps1 linguist-vendored
