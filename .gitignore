@@ -43,5 +43,8 @@ logs/
 *.war
 *.ear
 
+bootstrap-enterprise.ps1
+bootstrap-phase1.ps1
+
 # Local Results
 results/
